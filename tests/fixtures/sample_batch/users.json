@@ -1,0 +1,337 @@
+{
+  "source": "https://dummyjson.com/users?limit=0&select=id%2CfirstName%2ClastName%2CmaidenName%2Cage%2Cgender%2Cemail%2Cphone%2Cusername%2Crole%2Caddress%2Ccompany",
+  "entity": "users",
+  "ingestion_timestamp": "2026-09-27T14:17:30.638175+00:00",
+  "record_count": 8,
+  "api_total": 8,
+  "data": [
+    {
+      "id": 1,
+      "firstName": "Emily",
+      "lastName": "Johnson",
+      "maidenName": "Smith",
+      "age": 29,
+      "gender": "female",
+      "email": "emily.johnson@x.dummyjson.com",
+      "phone": "+81 965-431-3024",
+      "username": "emilys",
+      "role": "admin",
+      "address": {
+        "address": "626 Main Street",
+        "city": "Phoenix",
+        "state": "Mississippi",
+        "stateCode": "MS",
+        "postalCode": "29112",
+        "coordinates": {
+          "lat": -77.16213,
+          "lng": -92.084824
+        },
+        "country": "United States"
+      },
+      "company": {
+        "department": "Engineering",
+        "name": "Dooley, Kozey and Cronin",
+        "title": "Sales Manager",
+        "address": {
+          "address": "263 Tenth Street",
+          "city": "San Francisco",
+          "state": "Wisconsin",
+          "stateCode": "WI",
+          "postalCode": "37657",
+          "coordinates": {
+            "lat": 71.814525,
+            "lng": -161.150263
+          },
+          "country": "United States"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "firstName": "Michael",
+      "lastName": "Williams",
+      "maidenName": "",
+      "age": 36,
+      "gender": "male",
+      "email": "michael.williams@x.dummyjson.com",
+      "phone": "+49 258-627-6644",
+      "username": "michaelw",
+      "role": "admin",
+      "address": {
+        "address": "385 Fifth Street",
+        "city": "Houston",
+        "state": "Alabama",
+        "stateCode": "AL",
+        "postalCode": "38807",
+        "coordinates": {
+          "lat": 22.815468,
+          "lng": 115.608581
+        },
+        "country": "United States"
+      },
+      "company": {
+        "department": "Support",
+        "name": "Spinka - Dickinson",
+        "title": "Support Specialist",
+        "address": {
+          "address": "395 Main Street",
+          "city": "Los Angeles",
+          "state": "New Hampshire",
+          "stateCode": "NH",
+          "postalCode": "73442",
+          "coordinates": {
+            "lat": 79.098326,
+            "lng": -119.624845
+          },
+          "country": "United States"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "firstName": "Sophia",
+      "lastName": "Brown",
+      "maidenName": "",
+      "age": 43,
+      "gender": "female",
+      "email": "sophia.brown@x.dummyjson.com",
+      "phone": "+81 210-652-2785",
+      "username": "sophiab",
+      "role": "admin",
+      "address": {
+        "address": "1642 Ninth Street",
+        "city": "Washington",
+        "state": "Alabama",
+        "stateCode": "AL",
+        "postalCode": "32822",
+        "coordinates": {
+          "lat": 45.289366,
+          "lng": 46.832664
+        },
+        "country": "United States"
+      },
+      "company": {
+        "department": "Research and Development",
+        "name": "Schiller - Zieme",
+        "title": "Accountant",
+        "address": {
+          "address": "1896 Washington Street",
+          "city": "Dallas",
+          "state": "Nevada",
+          "stateCode": "NV",
+          "postalCode": "88511",
+          "coordinates": {
+            "lat": 20.086743,
+            "lng": -34.577107
+          },
+          "country": "United States"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "firstName": "James",
+      "lastName": "Davis",
+      "maidenName": "",
+      "age": 46,
+      "gender": "male",
+      "email": "james.davis@x.dummyjson.com",
+      "phone": "+49 614-958-9364",
+      "username": "jamesd",
+      "role": "admin",
+      "address": {
+        "address": "238 Jefferson Street",
+        "city": "Seattle",
+        "state": "Pennsylvania",
+        "stateCode": "PA",
+        "postalCode": "68354",
+        "coordinates": {
+          "lat": 16.782513,
+          "lng": -139.34723
+        },
+        "country": "United States"
+      },
+      "company": {
+        "department": "Support",
+        "name": "Pagac and Sons",
+        "title": "Research Analyst",
+        "address": {
+          "address": "1622 Lincoln Street",
+          "city": "Fort Worth",
+          "state": "Pennsylvania",
+          "stateCode": "PA",
+          "postalCode": "27768",
+          "coordinates": {
+            "lat": 54.91193,
+            "lng": -79.498328
+          },
+          "country": "United States"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "firstName": "Emma",
+      "lastName": "Miller",
+      "maidenName": "Johnson",
+      "age": 31,
+      "gender": "female",
+      "email": "emma.miller@x.dummyjson.com",
+      "phone": "+91 759-776-1614",
+      "username": "emmaj",
+      "role": "admin",
+      "address": {
+        "address": "607 Fourth Street",
+        "city": "Jacksonville",
+        "state": "Colorado",
+        "stateCode": "CO",
+        "postalCode": "26593",
+        "coordinates": {
+          "lat": 0.505589,
+          "lng": -157.43281
+        },
+        "country": "United States"
+      },
+      "company": {
+        "department": "Human Resources",
+        "name": "Graham - Gulgowski",
+        "title": "Quality Assurance Engineer",
+        "address": {
+          "address": "1460 Sixth Street",
+          "city": "San Antonio",
+          "state": "Idaho",
+          "stateCode": "ID",
+          "postalCode": "21965",
+          "coordinates": {
+            "lat": 44.346545,
+            "lng": -26.944701
+          },
+          "country": "United States"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "firstName": "Olivia",
+      "lastName": "Wilson",
+      "maidenName": "",
+      "age": 23,
+      "gender": "female",
+      "email": "olivia.wilson@x.dummyjson.com",
+      "phone": "+91 607-295-6448",
+      "username": "oliviaw",
+      "role": "moderator",
+      "address": {
+        "address": "547 First Street",
+        "city": "Fort Worth",
+        "state": "Tennessee",
+        "stateCode": "TN",
+        "postalCode": "83843",
+        "coordinates": {
+          "lat": 75.32627,
+          "lng": -26.15285
+        },
+        "country": "United States"
+      },
+      "company": {
+        "department": "Product Management",
+        "name": "Pfannerstill Inc",
+        "title": "Research Analyst",
+        "address": {
+          "address": "425 Sixth Street",
+          "city": "Indianapolis",
+          "state": "Oklahoma",
+          "stateCode": "OK",
+          "postalCode": "74263",
+          "coordinates": {
+            "lat": 74.986644,
+            "lng": -132.916888
+          },
+          "country": "United States"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "firstName": "Alexander",
+      "lastName": "Jones",
+      "maidenName": "",
+      "age": 39,
+      "gender": "male",
+      "email": "alexander.jones@x.dummyjson.com",
+      "phone": "+61 260-824-4986",
+      "username": "alexanderj",
+      "role": "moderator",
+      "address": {
+        "address": "664 Maple Street",
+        "city": "Indianapolis",
+        "state": "Delaware",
+        "stateCode": "DE",
+        "postalCode": "86684",
+        "coordinates": {
+          "lat": 35.289664,
+          "lng": 7.063255
+        },
+        "country": "United States"
+      },
+      "company": {
+        "department": "Engineering",
+        "name": "Dickens - Beahan",
+        "title": "Web Developer",
+        "address": {
+          "address": "996 Eighth Street",
+          "city": "Washington",
+          "state": "Kansas",
+          "stateCode": "KS",
+          "postalCode": "27858",
+          "coordinates": {
+            "lat": -75.462366,
+            "lng": -128.025697
+          },
+          "country": "United States"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "firstName": "Ava",
+      "lastName": "Taylor",
+      "maidenName": "",
+      "age": 28,
+      "gender": "female",
+      "email": "ava.taylor@x.dummyjson.com",
+      "phone": "+1 458-853-7877",
+      "username": "avat",
+      "role": "moderator",
+      "address": {
+        "address": "1197 First Street",
+        "city": "Fort Worth",
+        "state": "Rhode Island",
+        "stateCode": "RI",
+        "postalCode": "24771",
+        "coordinates": {
+          "lat": -81.194833,
+          "lng": -87.948158
+        },
+        "country": "United States"
+      },
+      "company": {
+        "department": "Marketing",
+        "name": "Nikolaus Inc",
+        "title": "Chief Executive Officer",
+        "address": {
+          "address": "930 Lincoln Street",
+          "city": "Austin",
+          "state": "Colorado",
+          "stateCode": "CO",
+          "postalCode": "47592",
+          "coordinates": {
+            "lat": 87.970083,
+            "lng": -42.769351
+          },
+          "country": "United States"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# StreamLens - pipeline, dashboard and tests (any OS, Python 3.10+).
+# Apache Airflow is installed separately on Linux/WSL: see requirements-airflow.txt.
+#
+# Tested with: Python 3.13 (Windows) and 3.12 (Ubuntu/WSL), pandas 3.0, SQLAlchemy 2.0/2.1,
+# psycopg 3.3, Streamlit 1.64, Plotly 7.1.
+
+# Ingestion
+requests>=2.31,<3
+
+# Data processing
+pandas>=2.2,<4
+numpy>=1.26
+
+# Database (PostgreSQL, psycopg 3 driver)
+SQLAlchemy>=2.0,<2.2
+psycopg[binary]>=3.2,<4
+python-dotenv>=1.0,<2
+
+# Dashboard
+streamlit>=1.50,<2
+plotly>=5.24
+
+# Tests
+pytest>=8

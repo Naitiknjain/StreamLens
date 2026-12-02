@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Credentials
+.env
+
+# Pipeline output (folders are kept via .gitkeep)
+raw_data/*
+!raw_data/.gitkeep
+staging/*
+!staging/.gitkeep
+rejected_records/*
+!rejected_records/.gitkeep
+logs/*
+!logs/.gitkeep
+sample_data/error_demo_batch/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+{
+  "batch_id": "sample_batch",
+  "derived_from": "20260927T141730Z",
+  "injected_faults": [],
+  "entities": {
+    "products": {
+      "file": "products.json",
+      "record_count": 32
+    },
+    "users": {
+      "file": "users.json",
+      "record_count": 8
+    },
+    "carts": {
+      "file": "carts.json",
+      "record_count": 8
+    }
+  }
+}

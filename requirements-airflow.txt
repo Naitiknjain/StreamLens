@@ -1,0 +1,17 @@
+# Airflow environment (Linux / WSL / macOS - Airflow does not run natively on Windows).
+# Always install together with the official constraints file for your Python version:
+#
+#   pip install -r requirements-airflow.txt \
+#     --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-3.3.2/constraints-3.12.txt"
+#
+# scripts/setup_airflow.sh does this for you.  Tested with Airflow 3.3.2 on Python 3.12.
+
+apache-airflow==3.3.2
+
+# Project dependencies needed inside Airflow tasks (versions come from the constraints file)
+requests
+pandas
+SQLAlchemy>=2
+psycopg[binary]
+python-dotenv
+pytest
